@@ -1,8 +1,28 @@
+" Auto-install vim-plug if missing
+let data_dir = '~/.vim'
+if empty(glob(data_dir . '/autoload/plug.vim'))
+  silent execute '!curl -fLo '.data_dir.'/autoload/plug.vim --create-dirs  https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
+  autocmd VimEnter * PlugInstall --sync | source $MYVIMRC
+endif
+
+call plug#begin('~/.vim/plugged')
+Plug 'tpope/vim-sensible'
+Plug 'ycm-core/YouCompleteMe', { 'do': './install.py' }
+Plug 'preservim/nerdtree'
+Plug 'flazz/vim-colorschemes'
+Plug 'vim-scripts/c.vim'
+Plug 'sudar/comments.vim'
+Plug 'powerline/powerline'
+Plug 'vim-scripts/winmanager'
+Plug 'dense-analysis/ale'
+Plug 'vim-scripts/taglist.vim'
+Plug 'fholgado/minibufexpl.vim'
+call plug#end()
+
 set number
 set laststatus=2
-colorscheme desert
+colorscheme molokai
 set statusline=%!getcwd()
-
 "------------------------------------------------------------------------------
 
 " nerdtree settings
@@ -51,7 +71,7 @@ let g:Powerline_symbols='unicode'
 
 "------------------------------------------------------------------------------
 
-let g:ycm_global_ycm_extra_conf = '~/.vim/pack/dplug_/start/YouCompleteMe/third_party/ycmd/cpp/ycm/.ycm_extra_conf.py'
+let g:ycm_global_ycm_extra_conf = '~/.vim/plugged/YouCompleteMe/third_party/ycmd/cpp/ycm/.ycm_extra_conf.py'
 
 "let g:ycm_error_symbol = '>>'
 "let g:ycm_warning_symbol = '>*'
