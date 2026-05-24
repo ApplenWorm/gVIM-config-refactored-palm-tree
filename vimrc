@@ -17,6 +17,9 @@ Plug 'vim-scripts/winmanager'
 Plug 'dense-analysis/ale'
 Plug 'vim-scripts/taglist.vim'
 Plug 'fholgado/minibufexpl.vim'
+Plug 'ziglang/zig.vim'
+Plug 'ocaml/vim-ocaml'
+Plug 'uiiaoo/java-syntax.vim'
 call plug#end()
 
 set number

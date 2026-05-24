@@ -5,6 +5,9 @@ https://github.com/preservim/nerdtree.git
 https://github.com/tpope/vim-sensible.git
 https://github.com/junegunn/vim-plug.git
 https://github.com/flazz/vim-colorschemes.git
+https://github.com/ziglang/zig.vim.git
+https://github.com/ocaml/vim-ocaml.git
+https://github.com/uiiaoo/java-syntax.vim.git
 
 [submodule "pack/colors/start/vim-colorschemes"]
 	path = pack/colors/start/vim-colorschemes
