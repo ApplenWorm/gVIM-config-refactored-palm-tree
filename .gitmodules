@@ -1,0 +1,24 @@
+[submodule "pack/colors/start/vim-colorschemes"]
+	path = pack/colors/start/vim-colorschemes
+	url = https://github.com/flazz/vim-colorschemes.git
+[submodule "pack/dplug_/start/YouCompleteMe"]
+	path = pack/dplug_/start/YouCompleteMe
+	url = https://github.com/ycm-core/YouCompleteMe.git
+[submodule "pack/dplug_/start/c.vim"]
+	path = pack/dplug_/start/c.vim
+	url = https://github.com/vim-scripts/c.vim.git
+[submodule "pack/dplug_/start/comments.vim"]
+	path = pack/dplug_/start/comments.vim
+	url = https://github.com/sudar/comments.vim.git
+[submodule "pack/dplug_/start/nerdtree"]
+	path = pack/dplug_/start/nerdtree
+	url = https://github.com/preservim/nerdtree.git
+[submodule "pack/dplug_/start/powerline"]
+	path = pack/dplug_/start/powerline
+	url = https://github.com/powerline/powerline.git
+[submodule "pack/dplug_/start/winmanager"]
+	path = pack/dplug_/start/winmanager
+	url = https://github.com/vim-scripts/winmanager.git
+[submodule "pack/git-plugins/start/ale"]
+	path = pack/git-plugins/start/ale
+	url = https://github.com/dense-analysis/ale.git
