@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/Users/emomalijonmurodzoda/Desktop/Gooogle DM/dev_/9627J-sourcecode_cc'
+let g:netrw_dirhist_7='/Users/emomalijonmurodzoda/Desktop/Gooogle DM/dev_'
+let g:netrw_dirhist_6='/Users/emomalijonmurodzoda'
+let g:netrw_dirhist_5='/Users/emomalijonmurodzoda/Desktop/Gooogle DM/dev_/9627J-sourcecode_cc'
+let g:netrw_dirhist_4='/Users/emomalijonmurodzoda/Desktop/Gooogle DM/dev_/llm-scheduling/denv'
+let g:netrw_dirhist_3='/Users/emomalijonmurodzoda/Desktop/Gooogle DM/dev_/9627J-sourcecode_cc'
+let g:netrw_dirhist_2='/Users/emomalijonmurodzoda/Desktop/MATHS INTEREST/PROJECT EULERS/p9'
+let g:netrw_dirhist_1='/Users/emomalijonmurodzoda/Desktop/MATHS INTEREST/PROJECT EULERS'
+let g:netrw_dirhist_0='/Users/emomalijonmurodzoda/Desktop/MATHS INTEREST/PROJECT EULERS/p7'
+let g:netrw_dirhist_9='/Users/emomalijonmurodzoda/Desktop/MATHS INTEREST/PROJECT EULERS'
